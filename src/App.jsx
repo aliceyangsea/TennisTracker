@@ -22,7 +22,7 @@ const STORAGE_KEY = "tennis-match-tracker-history-v3";
 const AI_MESSAGES_KEY = "tennis-match-tracker-ai-chat-v1";
 
 const statDefinitions = [
-  { key: "aces", label: "Aces", hint: "Free points from your serve." },
+  { key: "aces", label: "Aces", hint: "Free points from my serve." },
   { key: "doubleFaults", label: "Double Faults", hint: "A lower number is usually better." },
   { key: "firstServeMade", label: "1st Serves Made", hint: "How many first serves landed in." },
   { key: "firstServeAttempts", label: "1st Serve Attempts", hint: "Usually total service points played." },
